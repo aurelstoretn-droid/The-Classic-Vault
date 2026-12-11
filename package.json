@@ -1,0 +1,14 @@
+{
+  "name": "the-classic-vault",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "THE CLASSIC VAULT - Private Digital Museum & Interactive 3D Classic Car Collection",
+  "scripts": {
+    "generate-models": "node scripts/generate-models.mjs",
+    "serve": "npx serve ."
+  },
+  "dependencies": {
+    "three": "^0.170.0"
+  }
+}

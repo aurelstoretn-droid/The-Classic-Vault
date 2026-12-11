@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3D Experience — THE CLASSIC VAULT</title>
+  <meta name="description" content="Interactive 3D WebGL museum turntable inside The Classic Vault. Orbit, zoom, inspect exterior coachwork and interior cabins in real-time GLB." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/styles.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./js/vendor/three/three.module.min.js"
+      }
+    }
+  </script>
+</head>
+<body class="experience-page">
+  <div id="vault-preloader" class="vault-preloader" aria-hidden="true">
+    <div class="preloader-crest">CV</div>
+    <div class="preloader-title">THE CLASSIC VAULT</div>
+    <div class="preloader-sub">Initializing 3D Rotunda</div>
+    <div class="preloader-bar"></div>
+  </div>
+
+  <header class="vault-header">
+    <div class="nav-inner">
+      <a href="./index.html" class="brand-mark">
+        <span class="brand-emblem">CV</span>
+        <span class="brand-text">
+          <span class="brand-name">THE CLASSIC VAULT</span>
+          <span class="brand-tag">Private Collection · Est. Zurich</span>
+        </span>
+      </a>
+
+      <ul class="nav-links" aria-label="Primary Navigation">
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./collection.html">Collection</a></li>
+        <li><a href="./experience.html" class="is-active">Experience</a></li>
+        <li><a href="./about.html">About</a></li>
+        <li><a href="./contact.html">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="./collection.html" class="nav-cta">← Return to Collection</a>
+        <button type="button" id="nav-toggle" class="nav-toggle" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav id="mobile-drawer" class="mobile-drawer" aria-label="Mobile Navigation">
+    <a href="./index.html">Home <span class="idx">01</span></a>
+    <a href="./collection.html">Collection <span class="idx">02</span></a>
+    <a href="./experience.html" class="is-active">Experience <span class="idx">03</span></a>
+    <a href="./about.html">About <span class="idx">04</span></a>
+    <a href="./contact.html">Contact <span class="idx">05</span></a>
+  </nav>
+
+  <main class="xp-shell">
+    <!-- Three.js WebGL Mount -->
+    <div id="vault-canvas-wrap" aria-label="Interactive 3D Car Showroom"></div>
+
+    <!-- Model Loading Pill -->
+    <div id="xp-model-loader" class="xp-model-loader">Loading GLB Coachwork...</div>
+
+    <!-- Honest Fallback Plate -->
+    <div id="xp-fallback" class="xp-fallback" role="region" aria-label="Studio Plate Fallback">
+      <div class="xp-fallback-card">
+        <img id="xp-fallback-img" src="" alt="Classic car studio plate" />
+        <div class="xp-fallback-meta">
+          <div>
+            <h2 id="xp-fallback-title" style="font-family: var(--font-display); font-size: 1.8rem;"></h2>
+            <p id="xp-fallback-note" style="color: var(--pewter); font-size: 0.86rem; max-width: 600px;"></p>
+          </div>
+          <button type="button" id="btn-resume-3d" class="btn btn-gold">Return to 3D Model</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Top HUD -->
+    <div class="xp-hud-top">
+      <div class="xp-title-card">
+        <span class="eyebrow">3D Museum Turntable · GLB WebGL</span>
+        <h1 id="xp-car-name" class="xp-car-name">Loading...</h1>
+        <div id="xp-car-sub" class="xp-car-sub">Drag to orbit · Scroll or pinch to zoom</div>
+      </div>
+
+      <div class="xp-top-actions">
+        <a href="./collection.html" class="hud-btn">← Collection</a>
+        <button type="button" id="btn-toggle-specs" class="hud-btn">Specs &amp; Provenance</button>
+        <button type="button" id="btn-plate-fallback" class="hud-btn">Studio Plate</button>
+      </div>
+    </div>
+
+    <!-- Slide-out Spec & Provenance Drawer -->
+    <aside id="xp-spec-drawer" class="xp-spec-drawer" aria-label="Vehicle Specifications">
+      <h3 id="spec-drawer-title"></h3>
+      <p id="spec-drawer-note"></p>
+
+      <div class="xp-spec-list">
+        <div class="xp-spec-row"><span>Chassis</span><span id="xp-s-chassis"></span></div>
+        <div class="xp-spec-row"><span>Coachbuilder</span><span id="xp-s-coach"></span></div>
+        <div class="xp-spec-row"><span>Powertrain</span><span id="xp-s-engine"></span></div>
+        <div class="xp-spec-row"><span>Output</span><span id="xp-s-power"></span></div>
+        <div class="xp-spec-row"><span>Gearbox</span><span id="xp-s-trans"></span></div>
+        <div class="xp-spec-row"><span>Top Speed</span><span id="xp-s-speed"></span></div>
+        <div class="xp-spec-row"><span>Curb Weight</span><span id="xp-s-weight"></span></div>
+        <div class="xp-spec-row"><span>Production</span><span id="xp-s-prod"></span></div>
+        <div class="xp-spec-row"><span>Valuation Tier</span><span id="xp-s-val"></span></div>
+      </div>
+
+      <div class="xp-provenance-note">
+        <strong>3D Asset Note:</strong> Rendered in real-time from a bespoke multi-part glTF 2.0 binary (<code>.glb</code>) coachwork model crafted for The Classic Vault, featuring sculpted bodywork, wheels, lighting lenses, and an inspectable interior cabin.
+      </div>
+    </aside>
+
+    <!-- Bottom HUD: Camera Presets + Lighting + 10-Car Selector Rail -->
+    <div class="xp-hud-bottom">
+      <div class="xp-controls-bar">
+        <div class="cam-presets" role="group" aria-label="Camera Angles">
+          <button type="button" class="cam-btn is-active" data-cam="threeQuarter">3/4 Hero</button>
+          <button type="button" class="cam-btn" data-cam="front">Front</button>
+          <button type="button" class="cam-btn" data-cam="rear">Rear</button>
+          <button type="button" class="cam-btn" data-cam="side">Profile</button>
+          <button type="button" class="cam-btn" data-cam="detail">Detail</button>
+          <button type="button" class="cam-btn" data-cam="interior">Interior Cabin</button>
+        </div>
+
+        <div class="studio-toggles">
+          <button type="button" class="cam-btn is-active" data-mood="showroom">Showroom</button>
+          <button type="button" class="cam-btn" data-mood="chiaroscuro">Chiaroscuro</button>
+          <button type="button" class="cam-btn" data-mood="bronze">Bronze</button>
+          <button type="button" id="btn-autorotate" class="cam-btn is-active">Turntable: On</button>
+          <button type="button" id="btn-headlights" class="cam-btn is-active">Lights: On</button>
+        </div>
+      </div>
+
+      <div id="xp-car-rail" class="xp-car-rail" aria-label="Switch Vehicle in 3D Vault"></div>
+    </div>
+  </main>
+
+  <script src="./js/main.js"></script>
+  <script type="module" src="./js/experience.js"></script>
+</body>
+</html>

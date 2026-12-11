@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Private Contact — THE CLASSIC VAULT</title>
+  <meta name="description" content="Arrange a private curatorial viewing, archival research request, or concierge inquiry with The Classic Vault." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <div id="vault-preloader" class="vault-preloader" aria-hidden="true">
+    <div class="preloader-crest">CV</div>
+    <div class="preloader-title">THE CLASSIC VAULT</div>
+    <div class="preloader-sub">Private Concierge Desk</div>
+    <div class="preloader-bar"></div>
+  </div>
+
+  <header class="vault-header">
+    <div class="nav-inner">
+      <a href="./index.html" class="brand-mark">
+        <span class="brand-emblem">CV</span>
+        <span class="brand-text">
+          <span class="brand-name">THE CLASSIC VAULT</span>
+          <span class="brand-tag">Private Collection · Est. Zurich</span>
+        </span>
+      </a>
+
+      <ul class="nav-links" aria-label="Primary Navigation">
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./collection.html">Collection</a></li>
+        <li><a href="./experience.html">Experience</a></li>
+        <li><a href="./about.html">About</a></li>
+        <li><a href="./contact.html" class="is-active">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="./experience.html" class="nav-cta">Enter 3D Vault</a>
+        <button type="button" id="nav-toggle" class="nav-toggle" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav id="mobile-drawer" class="mobile-drawer" aria-label="Mobile Navigation">
+    <a href="./index.html">Home <span class="idx">01</span></a>
+    <a href="./collection.html">Collection <span class="idx">02</span></a>
+    <a href="./experience.html">Experience <span class="idx">03</span></a>
+    <a href="./about.html">About <span class="idx">04</span></a>
+    <a href="./contact.html" class="is-active">Contact <span class="idx">05</span></a>
+  </nav>
+
+  <main class="page-main">
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Private Client &amp; Curatorial Desk</span>
+        <h1>Request a Private Viewing</h1>
+        <p>
+          Access to our physical subterranean salons is strictly by prior appointment. Submit an archival or viewing inquiry below to connect with our curatorial team.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-grid">
+        <aside class="concierge-panel">
+          <div>
+            <span class="eyebrow">Salons &amp; Archives</span>
+            <h2 style="font-family: var(--font-display); font-size: 2rem; margin-top: 0.65rem;">Vault Locations</h2>
+          </div>
+
+          <div class="salon-item">
+            <h4>Zurich Flagship Vault</h4>
+            <p>Bahnhofstrasse Sub-Gallery · Climate-controlled subterranean wing housing primary European coachwork. Mon–Sat, Private Appointment.</p>
+          </div>
+
+          <div class="salon-item">
+            <h4>Monaco Harbour Salon</h4>
+            <p>Quai Antoine 1er · Seasonal Riviera exhibition &amp; historic rally preparation concierge during spring concours weeks.</p>
+          </div>
+
+          <div class="salon-item">
+            <h4>Pebble Beach Archive Desk</h4>
+            <p>Carmel-by-the-Sea · North American provenance verification &amp; archival documentation liaison.</p>
+          </div>
+
+          <div style="border-top: 1px solid var(--border-subtle); padding-top: 1.25rem; font-family: var(--font-mono); font-size: 0.74rem; color: var(--pewter);">
+            CONCIERGE DESK · CURATOR@CLASSICVAULT.ARCHIVE<br />
+            DIRECT LINE · +41 44 580 2500
+          </div>
+        </aside>
+
+        <form id="vault-contact-form" class="vault-form">
+          <div class="form-row">
+            <div class="field">
+              <label for="visitor-name">Full Name</label>
+              <input id="visitor-name" type="text" required placeholder="Alessandro Conti" />
+            </div>
+            <div class="field">
+              <label for="visitor-email">Private Email</label>
+              <input id="visitor-email" type="email" required placeholder="a.conti@atelier.ch" />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="preferred-salon">Preferred Salon</label>
+              <select id="preferred-salon">
+                <option value="Zurich Subterranean Vault">Zurich Subterranean Vault</option>
+                <option value="Monaco Harbour Salon">Monaco Harbour Salon</option>
+                <option value="Pebble Beach Archive Desk">Pebble Beach Archive Desk</option>
+                <option value="Digital 3D Curatorial Walkthrough">Digital 3D Curatorial Walkthrough</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="interest-car">Vehicle of Interest</label>
+              <select id="interest-car">
+                <option value="Full Ten-Car Collection">Full Ten-Car Collection</option>
+                <option value="1962 Ferrari 250 GTO">1962 Ferrari 250 GTO</option>
+                <option value="1957 Mercedes-Benz 300 SL Gullwing">1957 Mercedes-Benz 300 SL Gullwing</option>
+                <option value="1963 Aston Martin DB5">1963 Aston Martin DB5</option>
+                <option value="1961 Jaguar E-Type Series 1">1961 Jaguar E-Type Series 1</option>
+                <option value="1966 Lamborghini Miura P400">1966 Lamborghini Miura P400</option>
+                <option value="1955 Porsche 356 Speedster">1955 Porsche 356 Speedster</option>
+                <option value="1965 Shelby Cobra 427">1965 Shelby Cobra 427</option>
+                <option value="1938 Bugatti Type 57 Atlantic">1938 Bugatti Type 57 Atlantic</option>
+                <option value="1961 Ferrari 250 GT SWB">1961 Ferrari 250 GT SWB</option>
+                <option value="1959 Cadillac Eldorado Biarritz">1959 Cadillac Eldorado Biarritz</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="visitor-notes">Curatorial Notes or Preferred Dates</label>
+            <textarea id="visitor-notes" rows="4" required placeholder="Specify your preferred viewing dates, archival chassis interest, or photographic study request..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-gold" style="width: 100%;">Submit Private Inquiry</button>
+          <div id="form-confirm" class="form-confirm" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+
+    <section class="section" style="border-top: 1px solid var(--border-subtle); background: #090a0e;">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Visitor Protocol</span>
+            <h2>Frequently Asked Questions</h2>
+          </div>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button type="button" class="faq-btn">How do I inspect the interior cabin in the 3D Experience? <span class="plus">+</span></button>
+            <div class="faq-panel"><p>Open any vehicle in the 3D Experience page and click the “Interior Cabin” camera button in the bottom control bar. You can look around the dashboard gauges, steering wheel, and seats freely with mouse drag or touch.</p></div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-btn">Are the 3D cars real GLB models? <span class="plus">+</span></button>
+            <div class="faq-panel"><p>Yes. Every one of the ten classic cars loads a genuine binary glTF 2.0 (.glb) file via Three.js GLTFLoader, featuring sculpted bodywork, wheels, lighting lenses, and complete cabin interiors—never a flat image pretending to be 3D.</p></div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-btn">Can I run The Classic Vault locally or on GitHub Pages? <span class="plus">+</span></button>
+            <div class="faq-panel"><p>Yes. All HTML, CSS, JavaScript, images, and GLB assets use relative paths with zero external API keys. Serve the project with any static HTTP server (such as npx serve . or python -m http.server) or push directly to GitHub Pages.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="vault-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="brand-name" style="margin-bottom: 0.75rem;">THE CLASSIC VAULT</div>
+          <p style="color: var(--pewter); font-size: 0.88rem; max-width: 310px;">
+            An independent digital automobile museum dedicated to preserving ten defining masterworks of twentieth-century coachbuilding.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h5>Navigation</h5>
+          <ul>
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./collection.html">Car Collection</a></li>
+            <li><a href="./experience.html">3D Experience</a></li>
+            <li><a href="./about.html">About the Vault</a></li>
+            <li><a href="./contact.html">Private Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Featured Icons</h5>
+          <ul>
+            <li><a href="./experience.html?car=ferrari-250-gt-swb">1961 Ferrari 250 GT SWB</a></li>
+            <li><a href="./experience.html?car=lamborghini-miura-p400">1966 Lamborghini Miura</a></li>
+            <li><a href="./experience.html?car=bugatti-type-57-atlantic">1938 Bugatti Atlantic</a></li>
+            <li><a href="./experience.html?car=cadillac-eldorado-biarritz">1959 Cadillac Biarritz</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Private Salons</h5>
+          <ul>
+            <li><a href="./contact.html">Zurich Subterranean Vault</a></li>
+            <li><a href="./contact.html">Monaco Harbour Gallery</a></li>
+            <li><a href="./contact.html">Pebble Beach Concours Desk</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 THE CLASSIC VAULT · ALL RIGHTS RESERVED</span>
+        <span>TEN LEGENDARY CHASSIS · REAL-TIME WEBGL GLB ARCHIVE</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/main.js"></script>
+  <script src="./js/contact.js"></script>
+</body>
+</html>

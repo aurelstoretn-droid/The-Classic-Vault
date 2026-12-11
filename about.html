@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About the Vault — THE CLASSIC VAULT</title>
+  <meta name="description" content="Discover the curatorial philosophy, architectural design, and digital 3D preservation standards behind The Classic Vault." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <div id="vault-preloader" class="vault-preloader" aria-hidden="true">
+    <div class="preloader-crest">CV</div>
+    <div class="preloader-title">THE CLASSIC VAULT</div>
+    <div class="preloader-sub">Curatorial Monograph</div>
+    <div class="preloader-bar"></div>
+  </div>
+
+  <header class="vault-header">
+    <div class="nav-inner">
+      <a href="./index.html" class="brand-mark">
+        <span class="brand-emblem">CV</span>
+        <span class="brand-text">
+          <span class="brand-name">THE CLASSIC VAULT</span>
+          <span class="brand-tag">Private Collection · Est. Zurich</span>
+        </span>
+      </a>
+
+      <ul class="nav-links" aria-label="Primary Navigation">
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./collection.html">Collection</a></li>
+        <li><a href="./experience.html">Experience</a></li>
+        <li><a href="./about.html" class="is-active">About</a></li>
+        <li><a href="./contact.html">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="./experience.html" class="nav-cta">Enter 3D Vault</a>
+        <button type="button" id="nav-toggle" class="nav-toggle" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav id="mobile-drawer" class="mobile-drawer" aria-label="Mobile Navigation">
+    <a href="./index.html">Home <span class="idx">01</span></a>
+    <a href="./collection.html">Collection <span class="idx">02</span></a>
+    <a href="./experience.html">Experience <span class="idx">03</span></a>
+    <a href="./about.html" class="is-active">About <span class="idx">04</span></a>
+    <a href="./contact.html">Contact <span class="idx">05</span></a>
+  </nav>
+
+  <main class="page-main">
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Curatorial Philosophy</span>
+        <h1>Preserving Mechanical Sculpture</h1>
+        <p>
+          Founded as a private subterranean sanctuary, The Classic Vault unites ten irreplaceable silhouettes from 1938 to 1966 under strict archival lighting and interactive 3D documentation.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split-feature">
+        <div class="split-frame">
+          <img src="./assets/images/hero-vault.jpg" alt="Inside The Classic Vault subterranean museum hall" />
+        </div>
+        <div class="prose-block">
+          <span class="eyebrow">01 · The Architecture</span>
+          <h2>Subterranean Silence &amp; Bronze Light</h2>
+          <p>
+            Unlike crowded convention halls, a great coachbuilt automobile demands stillness. Our gallery is conceived around fluted obsidian basalt walls, climate-stabilized stone plinths, and calibrated champagne-gold light troughs that reveal every hand-wheeled aluminum fender crease.
+          </p>
+          <p>
+            Rather than overwhelming visitors with clutter, The Classic Vault isolates just ten benchmark machines—from Jean Bugatti’s pre-war Elektron dorsal seam to Harley Earl’s towering 1959 tailfins—each selected for an unmistakable leap in proportion, engineering, or cultural permanence.
+          </p>
+          <div style="margin-top: 1.5rem; display: flex; gap: 1rem; flex-wrap: wrap;">
+            <a href="./collection.html" class="btn btn-gold">Browse All Ten Chassis</a>
+            <a href="./experience.html" class="btn btn-outline">Open 3D Showroom</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="border-top: 1px solid var(--border-subtle); background: #090a0e;">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">02 · Methodology</span>
+            <h2>Museum Preservation Standards</h2>
+          </div>
+          <p>
+            Every digital artifact in The Classic Vault balances honest provenance with fluid real-time inspection across desktop, tablet, and mobile.
+          </p>
+        </div>
+
+        <div class="standards-grid">
+          <div class="standard-box">
+            <div class="num">STANDARD 01</div>
+            <h3>Bespoke GLB Geometry</h3>
+            <p>
+              All ten models are delivered as standalone glTF 2.0 binary (<code>.glb</code>) assets rendered in Three.js with smooth coachwork surfaces and zero external API keys.
+            </p>
+          </div>
+          <div class="standard-box">
+            <div class="num">STANDARD 02</div>
+            <h3>Interior Cabins</h3>
+            <p>
+              Every chassis includes sculpted seats, analog instrument clusters, wood or alloy steering wheels, and gated shifters accessible via the Interior Camera preset.
+            </p>
+          </div>
+          <div class="standard-box">
+            <div class="num">STANDARD 03</div>
+            <h3>Transparent Sourcing</h3>
+            <p>
+              We present our bespoke digital coachwork models honestly alongside high-resolution studio plates, never masking static photography as interactive 3D.
+            </p>
+          </div>
+          <div class="standard-box">
+            <div class="num">STANDARD 04</div>
+            <h3>Enduring Craft</h3>
+            <p>
+              Clean multi-page web standards ensure rapid loading, crisp mobile navigation, and reliable deployment across static hosts including GitHub Pages.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="vault-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="brand-name" style="margin-bottom: 0.75rem;">THE CLASSIC VAULT</div>
+          <p style="color: var(--pewter); font-size: 0.88rem; max-width: 310px;">
+            An independent digital automobile museum dedicated to preserving ten defining masterworks of twentieth-century coachbuilding.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h5>Navigation</h5>
+          <ul>
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./collection.html">Car Collection</a></li>
+            <li><a href="./experience.html">3D Experience</a></li>
+            <li><a href="./about.html">About the Vault</a></li>
+            <li><a href="./contact.html">Private Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Featured Icons</h5>
+          <ul>
+            <li><a href="./experience.html?car=jaguar-e-type">1961 Jaguar E-Type</a></li>
+            <li><a href="./experience.html?car=aston-martin-db5">1963 Aston Martin DB5</a></li>
+            <li><a href="./experience.html?car=shelby-cobra-427">1965 Shelby Cobra 427</a></li>
+            <li><a href="./experience.html?car=porsche-356-speedster">1955 Porsche 356 Speedster</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Private Salons</h5>
+          <ul>
+            <li><a href="./contact.html">Zurich Subterranean Vault</a></li>
+            <li><a href="./contact.html">Monaco Harbour Gallery</a></li>
+            <li><a href="./contact.html">Pebble Beach Concours Desk</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 THE CLASSIC VAULT · ALL RIGHTS RESERVED</span>
+        <span>TEN LEGENDARY CHASSIS · REAL-TIME WEBGL GLB ARCHIVE</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>THE CLASSIC VAULT — Private Digital Automobile Museum</title>
+  <meta name="description" content="Enter The Classic Vault: an exclusive private digital museum showcasing ten of the world's most legendary vintage collector cars in interactive 3D." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <!-- Preloader -->
+  <div id="vault-preloader" class="vault-preloader" aria-hidden="true">
+    <div class="preloader-crest">CV</div>
+    <div class="preloader-title">THE CLASSIC VAULT</div>
+    <div class="preloader-sub">Private Concours Archive</div>
+    <div class="preloader-bar"></div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="vault-header">
+    <div class="nav-inner">
+      <a href="./index.html" class="brand-mark">
+        <span class="brand-emblem">CV</span>
+        <span class="brand-text">
+          <span class="brand-name">THE CLASSIC VAULT</span>
+          <span class="brand-tag">Private Collection · Est. Zurich</span>
+        </span>
+      </a>
+
+      <ul class="nav-links" aria-label="Primary Navigation">
+        <li><a href="./index.html" class="is-active">Home</a></li>
+        <li><a href="./collection.html">Collection</a></li>
+        <li><a href="./experience.html">Experience</a></li>
+        <li><a href="./about.html">About</a></li>
+        <li><a href="./contact.html">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="./experience.html" class="nav-cta">Enter 3D Vault</a>
+        <button type="button" id="nav-toggle" class="nav-toggle" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav id="mobile-drawer" class="mobile-drawer" aria-label="Mobile Navigation">
+    <a href="./index.html" class="is-active">Home <span class="idx">01</span></a>
+    <a href="./collection.html">Collection <span class="idx">02</span></a>
+    <a href="./experience.html">Experience <span class="idx">03</span></a>
+    <a href="./about.html">About <span class="idx">04</span></a>
+    <a href="./contact.html">Contact <span class="idx">05</span></a>
+  </nav>
+
+  <main class="page-main">
+    <!-- Full-Screen Cinematic Hero -->
+    <section class="hero-vault">
+      <div class="hero-backdrop">
+        <img src="./assets/images/hero-vault.jpg" alt="Subterranean private classic automobile museum gallery" />
+        <div class="hero-vignette"></div>
+      </div>
+
+      <div class="hero-content">
+        <div class="container hero-grid">
+          <div>
+            <span class="eyebrow">Private Subterranean Exhibition · Ten Chassis</span>
+            <h1 class="hero-title">
+              Where Coachbuilt<br />
+              <span class="gold-italic">Legends</span> Live Forever
+            </h1>
+            <p class="hero-lead">
+              Step beyond heavy basalt doors into an invitation-only sanctuary of automotive sculpture. Inspect ten irreplaceable post-war and Art Deco motorcars—from Maranello’s 250 GTO to Jean Bugatti’s Type 57 Atlantic—rendered in real-time interactive 3D.
+            </p>
+            <div class="hero-actions">
+              <a href="./collection.html" class="btn btn-gold">Explore The Collection</a>
+              <a href="./experience.html" class="btn btn-outline">Launch 3D Gallery</a>
+            </div>
+          </div>
+
+          <div class="hero-metrics" aria-label="Vault Highlights">
+            <div class="metric-item">
+              <div class="metric-val">10</div>
+              <div class="metric-lbl">Museum Chassis</div>
+            </div>
+            <div class="metric-item">
+              <div class="metric-val">1938–66</div>
+              <div class="metric-lbl">Golden Era Span</div>
+            </div>
+            <div class="metric-item">
+              <div class="metric-val">360°</div>
+              <div class="metric-lbl">WebGL GLB Inspection</div>
+            </div>
+            <div class="metric-item">
+              <div class="metric-val">Cabin</div>
+              <div class="metric-lbl">Interior Camera Mode</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Curated Preview Trio -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Curated Highlights</span>
+            <h2>Three Pillars of the Vault</h2>
+          </div>
+          <p>
+            A glimpse inside the ten-car private assembly. Open the full Collection gallery to browse every chassis or step directly onto the 3D museum turntable.
+          </p>
+        </div>
+
+        <div id="home-preview-grid" class="preview-grid"></div>
+
+        <div style="margin-top: 2.75rem; display: flex; justify-content: center;">
+          <a href="./collection.html" class="btn btn-outline">View All Ten Classic Cars →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Architectural Philosophy -->
+    <section class="section" style="border-top: 1px solid var(--border-subtle); background: #090a0e;">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">The Private Sanctuary</span>
+            <h2>Built for Pure Connoisseurship</h2>
+          </div>
+          <p>
+            Every detail of The Classic Vault reflects quiet museum discipline—dark fluted basalt, calibrated bronze illumination, and tactile engineering provenance.
+          </p>
+        </div>
+
+        <div class="vault-pillars">
+          <article class="pillar-card">
+            <div class="pillar-num">01 / PROVENANCE</div>
+            <h3>Concours Authenticity</h3>
+            <p>
+              Each vehicle represents a turning point in coachbuilding—Scaglietti hand-formed alloy, Bertone wedge proportions, and Stuttgart spaceframe mastery preserved in digital permanence.
+            </p>
+          </article>
+          <article class="pillar-card">
+            <div class="pillar-num">02 / INTERACTIVE 3D</div>
+            <h3>True GLB Coachwork</h3>
+            <p>
+              Orbit freely around real binary glTF (.glb) models on a dark basalt turntable, inspect wire spokes and tailfins, toggle headlamps, and step inside every cockpit.
+            </p>
+          </article>
+          <article class="pillar-card">
+            <div class="pillar-num">03 / PRIVATE ACCESS</div>
+            <h3>By Private Invitation</h3>
+            <p>
+              Whether arranging a scholarly inspection, archival photography study, or private salon appointment, our curatorial desk welcomes fellow custodians.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="vault-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="brand-name" style="margin-bottom: 0.75rem;">THE CLASSIC VAULT</div>
+          <p style="color: var(--pewter); font-size: 0.88rem; max-width: 310px;">
+            An independent digital automobile museum dedicated to preserving ten defining masterworks of twentieth-century coachbuilding.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h5>Navigation</h5>
+          <ul>
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./collection.html">Car Collection</a></li>
+            <li><a href="./experience.html">3D Experience</a></li>
+            <li><a href="./about.html">About the Vault</a></li>
+            <li><a href="./contact.html">Private Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Featured Icons</h5>
+          <ul>
+            <li><a href="./experience.html?car=ferrari-250-gto">1962 Ferrari 250 GTO</a></li>
+            <li><a href="./experience.html?car=mercedes-300sl-gullwing">1957 Mercedes 300 SL</a></li>
+            <li><a href="./experience.html?car=bugatti-type-57-atlantic">1938 Bugatti Atlantic</a></li>
+            <li><a href="./experience.html?car=lamborghini-miura-p400">1966 Lamborghini Miura</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Private Salons</h5>
+          <ul>
+            <li><a href="./contact.html">Zurich Subterranean Vault</a></li>
+            <li><a href="./contact.html">Monaco Harbour Gallery</a></li>
+            <li><a href="./contact.html">Pebble Beach Concours Desk</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 THE CLASSIC VAULT · ALL RIGHTS RESERVED</span>
+        <span>TEN LEGENDARY CHASSIS · REAL-TIME WEBGL GLB ARCHIVE</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/main.js"></script>
+  <script type="module">
+    import { VAULT_CARS } from './js/cars-data.js';
+    const target = document.getElementById('home-preview-grid');
+    const featured = [VAULT_CARS[0], VAULT_CARS[1], VAULT_CARS[2]];
+    if (target) {
+      target.innerHTML = featured.map((car) => `
+        <article class="car-card">
+          <div class="car-card-media">
+            <img src="${car.image}" alt="${car.year} ${car.name}" loading="lazy" />
+            <span class="car-card-badge">VAULT NO. ${String(car.id).padStart(2, '0')}</span>
+          </div>
+          <div class="car-card-body">
+            <div class="car-card-head">
+              <h3 class="car-card-title">${car.name}</h3>
+              <span class="car-card-year">${car.year}</span>
+            </div>
+            <div class="car-card-cat">${car.origin}</div>
+            <p class="car-card-desc">${car.shortDescription}</p>
+            <div class="car-card-actions">
+              <a class="btn btn-gold btn-explore" href="./experience.html?car=${car.slug}">
+                EXPLORE CAR <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </div>
+        </article>
+      `).join('');
+    }
+  </script>
+</body>
+</html>
